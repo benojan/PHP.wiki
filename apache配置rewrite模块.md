@@ -26,14 +26,9 @@ service httpd restart
 `$/etc/init.d/apache2 restart`
 
 ## .htaccess文件的写法
-<IfModule mod_rewrite.c>
-
-  RewriteEngine On
-
-  RewriteCond %{REQUEST_FILENAME} !-d
-
-  RewriteCond %{REQUEST_FILENAME} !-f
-
-  RewriteRule ^(.*)$ index.php/$1 [QSA,PT,L]
-
-</IfModule>
+> <IfModule mod_rewrite.c>
+>   RewriteEngine On
+>   RewriteCond %{REQUEST_FILENAME} !-d
+>   RewriteCond %{REQUEST_FILENAME} !-f
+>   RewriteRule ^(.*)$ index.php/$1 [QSA,PT,L]
+> </IfModule>
