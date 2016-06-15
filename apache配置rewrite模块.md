@@ -1,30 +1,45 @@
-# 阿里云apache配置文件路径
+## 阿里云apache配置文件路径
 `/alidata/server/httpd/conf/httpd.conf`
+
 或者原始的：
+
 `/alidata/server/httpd-2.2.27/conf/httpd.conf(2.2.27为版本号)`
 
-#apache重启方式
+## apache重启方式
 service httpd restart
 
 ***
 
-# linux-mint的apache2配置文件路径
-`/etc/apache2/apache2.conf`  > 原始配置文件
-`/etc/apache2/sites-enabled/000-default.conf` > 虚拟主机配置文件
+## linux-mint的apache2配置文件路径
+> 原始配置文件
 
-# 开启rewrite模块
+`/etc/apache2/apache2.conf`
+
+> 虚拟主机配置文件
+
+`/etc/apache2/sites-enabled/000-default.conf`
+
+## 开启rewrite模块
 `$ln -s /etc/apache2/mods-available/rewrite.load /etc/apache2/mods-enabled/rewrite.load`
-`/etc/apache2/apache2.conf`  > 原始配置文件
 
-# apache2重启方式
+> 原始配置文件
+
+`/etc/apache2/apache2.conf`
+
+## apache2重启方式
 `$/etc/init.d/apache2 restart`
 
 ***
 
-# .htaccess文件的写法
+## .htaccess文件的写法
 <IfModule mod_rewrite.c>
+
   RewriteEngine On
+
   RewriteCond %{REQUEST_FILENAME} !-d
+
   RewriteCond %{REQUEST_FILENAME} !-f
+
   RewriteRule ^(.*)$ index.php/$1 [QSA,PT,L]
+
 </IfModule>
