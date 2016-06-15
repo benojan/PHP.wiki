@@ -8,8 +8,6 @@
 ## apache重启方式
 service httpd restart
 
-***
-
 ## linux-mint的apache2配置文件路径
 > 原始配置文件
 
@@ -28,8 +26,6 @@ service httpd restart
 
 ## apache2重启方式
 `$/etc/init.d/apache2 restart`
-
-***
 
 ## .htaccess文件的写法
 <IfModule mod_rewrite.c>
