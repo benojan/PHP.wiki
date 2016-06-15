@@ -26,7 +26,7 @@ service httpd restart
 `$/etc/init.d/apache2 restart`
 
 ## .htaccess文件的写法
-> <IfModule mod_rewrite.c>
+> <IfModule mod_rewrite.c><br/>
 >   RewriteEngine On
 >   RewriteCond %{REQUEST_FILENAME} !-d
 >   RewriteCond %{REQUEST_FILENAME} !-f
