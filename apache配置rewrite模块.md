@@ -6,24 +6,27 @@
 
 `/alidata/server/httpd-2.2.27/conf/httpd.conf(2.2.27为版本号)`
 
+### 开启rewrite模块
+> 取消注释：LoadModule rewrite_module modules/mod_rewrite.so
+
 ### apache重启方式
-service httpd restart
+> $service httpd restart
 
 ## linux-mint的apache2配置
 ### 文件路径
-> 原始配置文件
+原始配置文件
 
 `/etc/apache2/apache2.conf`
 
-> 虚拟主机配置文件
+虚拟主机配置文件
 
 `/etc/apache2/sites-enabled/000-default.conf`
 
 ### 开启rewrite模块
-`$ln -s /etc/apache2/mods-available/rewrite.load /etc/apache2/mods-enabled/rewrite.load`
+> $ln -s /etc/apache2/mods-available/rewrite.load /etc/apache2/mods-enabled/rewrite.load
 
 ### apache2重启方式
-`$/etc/init.d/apache2 restart`
+> $/etc/init.d/apache2 restart
 
 ## .htaccess文件的写法
 > &lt;IfModule mod_rewrite.c&gt; <br />
