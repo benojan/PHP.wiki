@@ -21,7 +21,7 @@
 ### 文件路径
 原始配置文件
 
-`/etc/apache2/apache2.conf`
+`/etc/apache2/apache2.conf` （就是httpd.conf）
 
 虚拟主机配置文件
 
