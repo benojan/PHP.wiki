@@ -16,7 +16,7 @@
 
 ## linux-mint的apache2配置
 ### host路径
-`/etc/host.conf`
+`/etc/hosts`
 
 ### 文件路径
 原始配置文件
