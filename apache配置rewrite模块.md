@@ -30,7 +30,7 @@
 ### 开启rewrite模块
 > $ln -s /etc/apache2/mods-available/rewrite.load /etc/apache2/mods-enabled/rewrite.load
 
-### 允许
+### 允许目录
 AllowOverride All
 
 ### apache2重启方式
